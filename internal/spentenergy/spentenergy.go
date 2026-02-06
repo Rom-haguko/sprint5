@@ -39,6 +39,4 @@ func MeanSpeed(steps int, height float64, duration time.Duration) float64 {
 func Distance(steps int, height float64) float64 {
 	return height * stepLengthCoefficient * float64(steps) / mInKm
 }
-	// if steps <= 0 || weight <= 0 || height <= 0 || duration < 0{
-	// 	return 0.0, fmt.Errorf("")
-	// }
+	
